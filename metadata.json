@@ -1,0 +1,6 @@
+{
+  "name": "CareerConnect",
+  "description": "Online job portal featuring user registration, role-based authentication, PDF resume uploads, and Job Seeker, Recruiter, and Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
